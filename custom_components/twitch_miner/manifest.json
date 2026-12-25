@@ -1,0 +1,13 @@
+{
+  "domain": "twitch_miner",
+  "name": "Twitch Miner",
+  "after_dependencies": ["frontend", "http"],
+  "codeowners": ["@SunkwiBOT"],
+  "config_flow": true,
+  "documentation": "https://github.com/SunkwiBOT/twitch-miner/blob/main/docs/HOME-ASSISTANT.md",
+  "integration_type": "hub",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/SunkwiBOT/twitch-miner/issues",
+  "requirements": [],
+  "version": "2026.12.0"
+}
